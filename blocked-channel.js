@@ -27,6 +27,7 @@ globalThis.blockedChannels =
     "pbdpodcast",
     "thedrderek",
     "thereactionarychristian",
+    "pangburn",
     
     //Ai Slop
     "sleeplesshistorian",
