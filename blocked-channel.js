@@ -25,9 +25,10 @@ globalThis.blockedChannels =
     "realcandaceO",
     "restoredcog",
     "pbdpodcast",
+    "thoughtcons",
     "thedrderek",
     "thereactionarychristian",
-    "thethinkinstitute"
+    "thethinkinstitute",
     "pangburn",
     
     //Ai Slop
