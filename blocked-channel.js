@@ -55,6 +55,9 @@ globalThis.blockedChannels =
     "isaacbutterfield",
     "tuckercarlson",
     
+    //Apologetics
+    "revealedapologetics",
+    
     //Science Disinformation / Anti-Science / Anti-Vaccine / Anti-Medical / Anti-Pharma
     "deepakchopra",
     "gaia",
